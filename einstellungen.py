@@ -1,5 +1,17 @@
-"""Platzhalter fuer einstellungen; die Umsetzung folgt im Bau."""
+"""Feste Einstellungen fuer einen wiederholbaren Lauf."""
 
-
-def __getattr__(name):
-    raise NotImplementedError(f"einstellungen.{name} ist noch nicht umgesetzt.")
+STARTWERT = 42
+STANDARD_TRAININGSBILDER = 128
+TESTBILDER = 64
+MAX_TRAININGSBILDER = 60000
+BATCHGROESSE = 32
+EPOCHEN_SNN = 2
+EPOCHEN_ANN = 3
+LERNRATE_SNN = 2e-3
+LERNRATE_ANN = 1e-3
+BETA_SNN = 0.9
+ZEITSCHRITTE_SNN = 25
+VERSTECKTE_NEURONEN = 128
+EINGABEGROESSE = 784
+KLASSEN = 10
+ERGEBNISDATEI = "ergebnisse.json"

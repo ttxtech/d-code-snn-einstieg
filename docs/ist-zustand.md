@@ -12,6 +12,7 @@ Was es heute gibt. Wird am Ende jedes Builds nachgeführt. Die Architektur eines
 | Klassisches Netz | ann.py | ReLU-Netz (784 → 128 → 10) auf der CPU trainieren und auswerten |
 | Auswertung | auswertung.py | Kennzahlen sammeln und ergebnisse.json atomar schreiben |
 | Einstellungen | einstellungen.py | fester Startwert, Bildanzahlen, Epochen und Lernraten |
+| Adapter-Zelle | grenze/ | Interpreterwechsel mit Elternwache (prozess.py) und atomarer Dateizugriff (dateisystem.py); in docs/stack.md als Adapter-Zelle genannt |
 
 ## Datenmodell
 

@@ -48,3 +48,7 @@ Regeln, die jede Architektur einhalten muss, damit sie nicht jedes Mal neu herge
 ## Zerstörerische Befehle dieses Stacks
 
 Jeder Eintrag hier gehört auch als Zeile in `.kit/leitplanken-projekt.txt`.
+
+## Ausnahme direkter Windows-Zugang
+
+- Nur die Adapter-Zelle `grenze/` kapselt Dateisystem, Prozessstart und Windows-Aufrufe für den Startbefehl.

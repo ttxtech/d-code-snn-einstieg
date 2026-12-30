@@ -1,0 +1,16 @@
+{
+  "ann": {
+    "genauigkeit": 0.609375,
+    "rechenoperationen": 6513280,
+    "testbilder": 64,
+    "trainingsbilder": 128,
+    "trainingszeit_s": 0.007
+  },
+  "snn": {
+    "genauigkeit": 0.578125,
+    "spikes": 3196,
+    "testbilder": 64,
+    "trainingsbilder": 128,
+    "trainingszeit_s": 0.102
+  }
+}
