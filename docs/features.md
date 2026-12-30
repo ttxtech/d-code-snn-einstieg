@@ -5,4 +5,4 @@ Ein Feature hat genau eine Spezifikation. Änderungen laufen über den Ablauf `a
 
 | Kennung | Name | Status | Abhängig von |
 | --- | --- | --- | --- |
-| F-001 | SNN-Einstieg mit snnTorch | geplant | Baue in diesem Projekt ein kleines, lauffähiges Python-Projekt zum Einstieg in Spiking Neural Networks (SNN) nach dem Mu | – |
+| F-001 | SNN-Einstieg mit snnTorch | im-bau | Baue in diesem Projekt ein kleines, lauffähiges Python-Projekt zum Einstieg in Spiking Neural Networks (SNN) nach dem Mu | – |
