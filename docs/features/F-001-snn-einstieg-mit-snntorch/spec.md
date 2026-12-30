@@ -32,12 +32,12 @@ Jedes Kriterium ist einzeln mit Ja oder Nein prüfbar.
 
 - Ausgangslage: Der Startbefehl wurde ausgeführt.
 - Handlung: Der Benutzer prüft den Projektordner.
-- Erwartetes Ergebnis: Nach erfolgreichem Abschluss liegt ergebnisse.json vor und enthält die Kennzahlen beider Modelle; ein abgebrochener oder fehlgeschlagener Lauf hinterlässt keine Datei, die als vollständiges Ergebnis gilt.
+- Erwartetes Ergebnis: Nach erfolgreichem Abschluss liegt genau eine Ergebnisdatei vor und enthält die Kennzahlen beider Modelle; ein abgebrochener oder fehlgeschlagener Lauf hinterlässt keine Datei, die als vollständiges Ergebnis gilt.
 
 ### F-001-A05 · Dokumentation mit Zahlen und Startanleitung
 
 - Ausgangslage: Der Startbefehl ist erfolgreich abgeschlossen.
-- Handlung: Der Benutzer öffnet die Datei README.md.
+- Handlung: Der Benutzer öffnet die Dokumentation.
 - Erwartetes Ergebnis: Die Datei enthält eine Tabelle mit den gemessenen Kennzahlen beider Modelle und eine Startanleitung, die den Startbefehl nennt und beschreibt, wie die Ergebnisse entstehen.
 
 ### F-001-A06 · Tests sind grün
@@ -54,9 +54,9 @@ Jedes Kriterium ist einzeln mit Ja oder Nein prüfbar.
 
 ### F-001-A08 · Veröffentlichtes Repository
 
-- Ausgangslage: Das Projekt ist als Git-Repository angelegt, Training und Vergleich sind abgeschlossen.
+- Ausgangslage: Das Projekt ist als Repository angelegt, Training und Vergleich sind abgeschlossen.
 - Handlung: Der Ablauf veröffentlicht das Repository.
-- Erwartetes Ergebnis: Das Repository ist unter dem Namen d-code-snn-einstieg im Konto ttxtech auf GitHub abrufbar und enthält Quelltext, Tests, die README und die Ergebnisdatei.
+- Erwartetes Ergebnis: Das Repository ist unter dem Namen d-code-snn-einstieg im Konto ttxtech öffentlich abrufbar und enthält Quelltext, Tests, die Dokumentation und die Ergebnisdatei.
 
 ### F-001-A09 · Verständliche Reaktion bei unzulässiger Eingabe oder fehlenden Daten
 
@@ -73,7 +73,7 @@ Der Startbefehl nimmt eine optionale ganze Zahl entgegen: die Anzahl der Trainin
 3. **F-001-A03 · Wiederholung:** Befehl/Aufruf: `python main.py` (zweiter Lauf, unverändert) · Eingabe: keine · Erwartete Ausgabe: Alle Kennzahlen sind identisch mit dem ersten Lauf.
 4. **F-001-A04 · Ergebnisdatei:** Befehl/Aufruf: `ergebnisse.json` im Projektordner öffnen · Eingabe: keine · Erwartete Ausgabe: Die Datei ist vorhanden und enthält die Kennzahlen beider Modelle.
 5. **F-001-A05 · Dokumentation:** Befehl/Aufruf: `README.md` öffnen · Eingabe: keine · Erwartete Ausgabe: Tabelle mit den Kennzahlen beider Modelle und Startanleitung mit dem Startbefehl.
-6. **F-001-A06 · Tests:** Befehl/Aufruf: `python -m pytest` · Eingabe: keine · Erwartete Ausgabe: Alle Tests grün, mindestens ein bestandener Test, kein Fehlschlag.
+6. **F-001-A06 · Tests:** Befehl/Aufruf: `python -m unittest discover -s tests -v` · Eingabe: keine · Erwartete Ausgabe: Alle Tests grün, mindestens ein bestandener Test, kein Fehlschlag.
 7. **F-001-A07 · Laufzeit:** Befehl/Aufruf: `python main.py` · Eingabe: keine · Erwartete Ausgabe: Der Lauf ist auf der CPU in wenigen Minuten abgeschlossen.
 8. **F-001-A08 · Veröffentlichung:** Befehl/Aufruf: das Repository d-code-snn-einstieg im Konto ttxtech auf GitHub öffnen · Eingabe: keine · Erwartete Ausgabe: Das Repository ist abrufbar und enthält Quelltext, Tests, README und Ergebnisdatei.
 9. **F-001-A09 · Unzulässige Eingabe:** Befehl/Aufruf: `python main.py` mit einem unzulässigen Wert · Eingabe: siehe „Unsinnige Eingaben“ · Erwartete Ausgabe: verständliche Meldung, kein Absturz, keine Ergebnisdatei.
