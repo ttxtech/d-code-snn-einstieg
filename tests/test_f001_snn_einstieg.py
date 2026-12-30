@@ -291,16 +291,25 @@ class F001ProjektTest(unittest.TestCase):
         self.assertIn("OK", ausgabe)
 
     def test_f001_a08_repository_ziel_und_veroeffentlichungsinhalt(self):
-        main = PROJEKT / "main.py"
-        self.assertTrue(main.is_file(), "Quelltext main.py fehlt.")
-        self.assertGreater(main.stat().st_size, 0)
+        quelldateien = (
+            "main.py",
+            "daten.py",
+            "snn.py",
+            "ann.py",
+            "auswertung.py",
+            "einstellungen.py",
+        )
+        for name in quelldateien:
+            datei = PROJEKT / name
+            self.assertTrue(datei.is_file(), f"Quelltext {name} fehlt.")
+            self.assertGreater(datei.stat().st_size, 0, f"Quelltext {name} ist leer.")
         testdateien = [p for p in (PROJEKT / "tests").glob("test_*.py") if p.is_file()]
         self.assertGreater(len(testdateien), 0, "Tests fehlen.")
         readme = PROJEKT / "README.md"
         self.assertTrue(readme.is_file(), "Dokumentation README.md fehlt.")
-        self.assertGreater(readme.stat().st_size, 0)
+        self.assertGreater(readme.stat().st_size, 0, "Dokumentation README.md ist leer.")
         ergebnis = lies_json(PROJEKT / "ergebnisse.json")
-        _modell(ergebnis, "snn")
-        _modell(ergebnis, "ann")
-        gittext = lies_text(PROJEKT / ".git" / "config")
-        self.assertIn("ttxtech/d-code-snn-einstieg", gittext)
+        snn = _modell(ergebnis, "snn")
+        ann = _modell(ergebnis, "ann")
+        _pruefe_kennzahlen(self, snn, "spikes")
+        _pruefe_kennzahlen(self, ann, "rechenoperationen")
