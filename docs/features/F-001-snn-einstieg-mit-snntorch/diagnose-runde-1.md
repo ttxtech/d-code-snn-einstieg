@@ -1,10 +1,10 @@
 # Diagnose Runde 1
 
 ## Ursache
-Das Bau-Modell (deepseek-flash, laut Rollen in docs/berichte/2026-12-30-F-001.md) hat den gesamten Bau in einem einzigen Denkdurchgang zu lösen versucht und überschritt dabei die Denk-Grenze von 150000 Zeichen, bevor eine Antwort entstand; derselbe Befund steht zweimal im Bericht (Z.13–14), ohne Ausgabe. Ein Fehler am Code oder an einem Test ist es nicht: das Grundgerüst (platzhalter.py) setzt die Spezifikation noch nicht um, und alle Aufgaben in plan.md stehen auf „offen“.
+Der Test test_f001_a06_testbefehl_ist_gruen (tests/test_f001_snn_einstieg.py, Zeile 271) führt den festgelegten Testbefehl als Unterprozess aus und startet damit die gesamte Testreihe ein zweites Mal. Im roten Test-Stand scheitert dieser Unterlauf, und seine Abschlusszeile mit der Testzahl („Ran 19 tests“) gerät über die Fehlermeldung zusätzlich in die äußere Ausgabe; D-Code summiert beide Zeilen zu 38. Im grünen Bau-Stand besteht der Unterlauf und seine Ausgabe wird eingefangen statt gedruckt, sodass nur die äußere Zeile mit 19 gezählt wird; die Prüfung meldet deshalb 19 < 38.
 
 ## Reparaturschritt
-Der Bau baut je Antwort genau eine Aufgabe aus plan.md, beginnend mit T01 (Daten laden und deterministisch teilen): erst den Test schreiben und rot laufen lassen, dann bis grün bauen und die Antwort schließen; nie mehrere Aufgaben in einem Denkdurchgang.
+Die Sitzung „test“ berichtigt test_f001_a06_testbefehl_ist_gruen so, dass er die Testreihe nicht mehr als Unterprozess vollständig erneut ausführt und keine zweite Testzahl-Zeile in die rote Ausgabe gelangen kann. Nachweis: der rote und der grüne Lauf melden dieselbe Testzahl.
 
 ## Ort
-Umsetzung
+Test

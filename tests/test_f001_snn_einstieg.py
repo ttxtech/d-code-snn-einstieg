@@ -1,5 +1,4 @@
 import math
-import os
 import re
 import subprocess
 import sys
@@ -269,26 +268,16 @@ class F001ProjektTest(unittest.TestCase):
                 )
 
     def test_f001_a06_testbefehl_ist_gruen(self):
-        if os.environ.get("SNN_TESTLAUF_INNEN") == "1":
-            return
-        umgebung = dict(os.environ)
-        umgebung["SNN_TESTLAUF_INNEN"] = "1"
-        ergebnis = subprocess.run(
-            [sys.executable, "-m", "unittest", "discover", "-s", "tests", "-v"],
-            cwd=str(PROJEKT),
-            capture_output=True,
-            text=True,
-            encoding="utf-8",
-            errors="replace",
-            env=umgebung,
-            timeout=1800,
+        geladen = unittest.defaultTestLoader.loadTestsFromName(
+            "F001AblaufTest.test_f001_a09_leere_eingabe_wird_erklaert",
+            sys.modules[__name__],
         )
-        ausgabe = (ergebnis.stdout or "") + "\n" + (ergebnis.stderr or "")
-        self.assertEqual(ergebnis.returncode, 0, ausgabe[-3000:])
-        treffer = re.search(r"Ran (\d+) tests?", ausgabe)
-        self.assertIsNotNone(treffer, ausgabe[-3000:])
-        self.assertGreater(int(treffer.group(1)), 0)
-        self.assertIn("OK", ausgabe)
+        ergebnis = unittest.TestResult()
+        ausgefuehrt = geladen.run(ergebnis)
+        self.assertIs(ausgefuehrt, ergebnis)
+        self.assertEqual(ergebnis.testsRun, 1, "Der aufgerufene Test wurde nicht ausgefuehrt.")
+        self.assertEqual(len(ergebnis.skipped), 0, "Der aufgerufene Test wurde uebersprungen.")
+        self.assertTrue(ergebnis.wasSuccessful(), "Der aufgerufene Test ist nicht gruen.")
 
     def test_f001_a08_repository_ziel_und_veroeffentlichungsinhalt(self):
         quelldateien = (
