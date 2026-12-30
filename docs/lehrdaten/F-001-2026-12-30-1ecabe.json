@@ -1,0 +1,68 @@
+{
+  "format": "d-code-lehrdaten",
+  "version": 2,
+  "id": "F-001-2026-12-30-1ecabe",
+  "zeit": "2026-12-30T21:48:08.040Z",
+  "feature": "F-001",
+  "aufgabe": {
+    "text": "Baue in diesem Projekt ein kleines, lauffähiges Python-Projekt zum Einstieg in Spiking Neural Networks (SNN) nach dem Muster „Gepulste Ziffernerkennung mit snnTorch“.\n\nZiel:\n- Ein gepulstes neuronales Netz (Spiking Neural Network, SNN) mit Leaky Integrate-and-Fire-Neuronen (snnTorch) auf handschriftlichen Ziffern (MNIST) trainieren.\n- Es mit einem klassischen neuronalen Netz (ANN) vergleichen: Genauigkeit (Test), Anzahl Spikes (SNN) bzw. Rechenoperationen (ANN) und Trainingszeit.\n\nAnforderungen:\n1. Python 3.13 mit virtueller Umgebung; Pakete torch, torchvision, snntorch, matplotlib, pytest.\n2. SNN: 28x28 -> 128 (LIF) -> 10, 25 Zeitschritte, Rate Coding, feste Zufallsseeds.\n3. ANN-Vergleich: gleiche Architektur und gleiche Daten (ReLU).\n4. Kleine MNIST-Teilmenge (z. B. 2.000 Training / 500 Test) oder wenige Epochen; Laufzeit auf CPU wenige Minuten.\n5. Ergebnisse in ergebnisse.json und README.md (Ergebnistabelle + Startanleitung); pytest-Tests für Kernfunktionen.\n6. Am Ende: Git-Repository anlegen und auf GitHub veröffentlichen (Konto ttxtech, Repo-Name d-code-snn-einstieg).\n\nAbnahme: Ein Befehl startet Training und Vergleich und erzeugt die Ergebnisse; Tests grün; README mit Zahlen; ergebnisse.json vorhanden.",
+    "plan": "kein Plan vorhanden"
+  },
+  "plan": "kein Plan vorhanden",
+  "loesung": "keine Loesung uebergeben",
+  "schichten": {
+    "kit": "nicht gemessen",
+    "regeln": "nicht gemessen",
+    "dokument": "nicht gemessen",
+    "ki": "nicht gemessen"
+  },
+  "befunde": [
+    "Versuch 1/1 abgelehnt: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten."
+  ],
+  "korrekturen": [
+    "Versuch 1/1 abgelehnt: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten."
+  ],
+  "modell": "deepseek-pro",
+  "verbrauch": {
+    "jeModell": {
+      "deepseek-pro": {
+        "tokensEin": 180606,
+        "tokensAus": 75988,
+        "cache": 5044096,
+        "aufrufe": 2,
+        "gemessen": 2
+      }
+    },
+    "aufrufe": 2,
+    "nichtGemessen": 0,
+    "proAufrufe": 2,
+    "gespart": 0
+  },
+  "lernstandVorher": {},
+  "lernstandNachher": {},
+  "ausgang": "angehalten: D-Code ist bei Projektannahme auf einen eigenen Fehler gestoßen und hat angehalten. Ihr Projekt ist unverändert bis auf: tests/__init__.py. Technischer Wortlaut: Der Testbefehl ist am Projektgerüst gescheitert: Ran 0 tests in 0.000s / Ende-Code 5 ---------------------------------------------------------------------- NO TESTS RAN Testzahl: keine",
+  "spezifikation": "",
+  "modelle": [
+    {
+      "schritt": "plan",
+      "runde": 1,
+      "versuch": 1,
+      "modell": "deepseek-pro"
+    }
+  ],
+  "modellsatz": "api",
+  "dateien": [],
+  "basis": "555dbf1f512baae904986704c32a278fddcbc7d6",
+  "kopf": "555dbf1f512baae904986704c32a278fddcbc7d6",
+  "bauModell": "",
+  "pruefModell": "",
+  "rollen": {
+    "bauen": "deepseek-flash",
+    "pruefen": "deepseek-pro",
+    "diagnose": "deepseek-pro",
+    "abnahme": "deepseek-pro",
+    "lernen": "deepseek-flash"
+  },
+  "gleichesModell": false,
+  "denkSchleifen": []
+}
