@@ -1,0 +1,25 @@
+{
+  "format": "d-code-lernnachweis",
+  "version": 1,
+  "id": "F-001-2026-12-30-0157c2",
+  "zeit": "2026-12-30T22:11:58.055Z",
+  "feature": "F-001",
+  "modell": "",
+  "dauerMs": "nicht gemessen",
+  "schritte": "nicht gemessen",
+  "proAufrufe": 2,
+  "gateRunden": "nicht gemessen",
+  "tokens": {
+    "jeModell": {
+      "deepseek-pro": {
+        "ein": "nicht gemessen",
+        "aus": "nicht gemessen",
+        "cacheTreffer": "nicht gemessen"
+      }
+    }
+  },
+  "befunde": [],
+  "rueckfragen": [],
+  "gelerntes": [],
+  "zahl": "0157c2"
+}
