@@ -4,22 +4,33 @@ Der vorhandene Stack wird respektiert. Das Kit setzt keinen eigenen durch.
 
 ## Womit gebaut wird
 
-<!-- Sprache, Framework, Datenbank, Hosting -->
+- Sprache: Python 3.13
+- Rahmen: snnTorch (Leaky Integrate-and-Fire-Neuronen) auf PyTorch; torchvision lädt MNIST; klassisches ANN mit ReLU als Vergleich
+- Werkzeuge: virtuelle Umgebung (venv); Pakete torch, torchvision, snntorch, matplotlib, pytest
 
-## Befehle
+## Prüfungen (Gates)
 
-| Zweck | Befehl | Woran man Erfolg erkennt |
+| Zweck | Befehl | Erfolg |
 | --- | --- | --- |
-| App starten |  |  |
-| Tests einer Datei |  | Anzahl gelaufener Tests > 0 |
-| Alle Tests |  | Anzahl gelaufener Tests > 0 |
-| Production-Build |  |  |
-| Linter (Warnungen sind Fehler) |  |  |
-| Format-Prüfung |  |  |
-| Typprüfung |  |  |
-| Sicherheitsprüfung |  |  |
+| Tests | `python -m unittest discover -s tests -v` | Anzahl gelaufener Tests > 0 |
+| Linter | gibt es nicht: kein Linter im Projekt eingerichtet | – |
+| Format | gibt es nicht: kein Formatierer im Projekt eingerichtet | – |
+| Build | gibt es nicht: Python wird direkt ausgeführt, kein Übersetzungsbefehl | – |
 
-Diese Befehle bilden das Tor aus automatischen Checks im Ablauf `build`. Hat der Stack einen Check nicht, steht dort „gibt es nicht“ mit Grund.
+## Befehle / Prüfwerkzeuge
+
+| Werkzeug | Fassung | Prüfbefehl |
+| --- | --- | --- |
+| gitleaks | `gitleaks version` | `gitleaks detect --source . --no-banner --redact --exit-code 1` |
+| semgrep | `semgrep --version` | `semgrep scan --quiet --error --config auto .` |
+| trivy | `trivy --version` | `trivy fs --quiet --scanners vuln --exit-code 1 .` |
+| osv-scanner | `osv-scanner --version` | `osv-scanner scan source -r .` |
+| syft | `syft version` | `syft dir:. --quiet` |
+| grype | `grype version` | `grype dir:. --fail-on high` |
+| cargo-deny | gibt es nicht: kein Rust-Teil im Projekt | – |
+| cargo-audit | gibt es nicht: kein Rust-Teil im Projekt | – |
+| bandit | `bandit --version` | `bandit -q -r . -x ./.venv,./venv,./node_modules,./.git,./build,./dist` |
+| pip-audit | `pip-audit --version` | `pip-audit` |
 
 ## Erlaubte Ausnahmen bei Checks
 
@@ -32,11 +43,7 @@ Nur mit dem Ja des Menschen, jede mit Begründung.
 
 Regeln, die jede Architektur einhalten muss, damit sie nicht jedes Mal neu hergeleitet werden.
 
-<!-- Beispiele: Zugriffsregeln auf Daten vor dem ersten Datensatz; Schutz gegen Ausprobieren von Passwörtern bei Login und Registrierung von Anfang an -->
-
 ## Stolpersteine dieses Stacks
-
-Konfigurationsdetails, die schon einmal Zeit gekostet haben (Testwerkzeuge, die sich stören; Build, der trotz grüner Tests scheitert).
 
 ## Zerstörerische Befehle dieses Stacks
 
