@@ -13,28 +13,24 @@ from grenze.dateisystem import ergebnisdatei_pfad
 from grenze.prozess import pakete_vorhanden, starte_elternwache, starte_kindprozess
 
 
-class EingabeFehler(Exception):
-    """Die uebergebene Anzahl Trainingsbilder ist unzulaessig."""
-
-
 def pruefe_eingabe(argumente):
     if len(argumente) > 1:
-        raise EingabeFehler("Fehler: Es wird hoechstens eine Anzahl von Trainingsbildern erwartet.")
+        raise ValueError("Fehler: Es wird hoechstens eine Anzahl von Trainingsbildern erwartet.")
     if not argumente:
         return STANDARD_TRAININGSBILDER
     roh = argumente[0]
     try:
         wert = int(roh)
     except ValueError as fehler:
-        raise EingabeFehler(
+        raise ValueError(
             f'Fehler: "{roh}" ist keine ganze Zahl. Bitte eine ganze Zahl groesser als null angeben (mindestens 1).'
         ) from fehler
     if wert <= 0:
-        raise EingabeFehler(
+        raise ValueError(
             "Fehler: Die Anzahl der Trainingsbilder muss groesser als null sein (mindestens 1)."
         )
     if wert > MAX_TRAININGSBILDER:
-        raise EingabeFehler(
+        raise ValueError(
             f"Fehler: Die Anzahl der Trainingsbilder darf hoechstens {MAX_TRAININGSBILDER} betragen."
         )
     return wert
@@ -106,7 +102,7 @@ def main():
     starte_elternwache()
     try:
         anzahl = pruefe_eingabe(sys.argv[1:])
-    except EingabeFehler as fehler:
+    except ValueError as fehler:
         sys.stderr.write(f"{fehler}\n")
         return 1
     if not pakete_vorhanden():

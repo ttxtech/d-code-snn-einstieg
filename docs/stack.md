@@ -5,8 +5,8 @@ Der vorhandene Stack wird respektiert. Das Kit setzt keinen eigenen durch.
 ## Womit gebaut wird
 
 - Sprache: Python 3.13
-- Rahmen: snnTorch (Leaky Integrate-and-Fire-Neuronen) auf PyTorch; torchvision lädt MNIST; klassisches ANN mit ReLU als Vergleich
-- Werkzeuge: virtuelle Umgebung (venv); Pakete torch, torchvision, snntorch, matplotlib, pytest
+- Rahmen: snnTorch (Leaky Integrate-and-Fire-Neuronen) auf PyTorch; der Adapter lädt die MNIST-IDX-Rohdaten, daten.py parst sie mit torch; klassisches ANN mit ReLU als Vergleich
+- Werkzeuge: virtuelle Umgebung (venv); Pakete torch, snntorch, hypothesis, pytest
 
 ## Prüfungen (Gates)
 

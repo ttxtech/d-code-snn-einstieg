@@ -4,7 +4,7 @@ Dieses Projekt trainiert ein gepulstes neuronales Netz (SNN) mit snnTorch auf ei
 
 ## Startanleitung
 
-Voraussetzung ist Python 3.13 mit den Paketen aus `requirements.txt` (torch, torchvision, snntorch, hypothesis); im Projektordner steht die virtuelle Umgebung `.venv` bereit.
+Voraussetzung ist Python 3.13 mit den Paketen aus `requirements.txt` (torch, snntorch, hypothesis); im Projektordner steht die virtuelle Umgebung `.venv` bereit.
 
 Der Startbefehl lautet:
 
@@ -18,7 +18,7 @@ Optional nimmt der Befehl eine ganze Zahl groesser als null entgegen: die Anzahl
 python main.py 256
 ```
 
-Ohne Angabe werden 128 Trainingsbilder verwendet. Beide Modelle nutzen dieselben Trainings- und Testdaten (64 Testbilder), denselben festen Startwert und laufen auf der CPU. Zuerst wird das SNN trainiert (Rate Coding, 25 Zeitschritte, Leaky Integrate-and-Fire-Neuronen), danach das klassische ANN. Anschliessend werden die Kennzahlen beider Modelle in `ergebnisse.json` atomar geschrieben und als Tabelle ausgegeben. Ein erneuter Lauf mit unveraenderten Einstellungen liefert identische Kennzahlen; eine vorhandene Ergebnisdatei wird vollstaendig ersetzt. Unzulaessige Eingaben und fehlende Daten werden mit einer verstaendlichen Meldung und einem Fehler-Ende-Code beantwortet, ohne eine Ergebnisdatei zu erzeugen.
+Ohne Angabe werden 128 Trainingsbilder verwendet. Beide Modelle nutzen dieselben Trainings- und Testdaten (64 Testbilder), denselben festen Startwert und laufen auf der CPU. Die MNIST-IDX-Rohdaten werden ueber den Adapter aus dem lokalen Cache gelesen (Elternordner des torch.hub-Verzeichnisses, Unterordner mnist/MNIST/raw) und bei Bedarf aus dem Netz nachgeladen; ohne Netz und ohne Cache erscheint eine verstaendliche Fehlermeldung. Zuerst wird das SNN trainiert (Rate Coding, 25 Zeitschritte, Leaky Integrate-and-Fire-Neuronen), danach das klassische ANN. Anschliessend werden die Kennzahlen beider Modelle in `ergebnisse.json` atomar geschrieben und als Tabelle ausgegeben. Ein erneuter Lauf mit unveraenderten Einstellungen liefert identische Kennzahlen; eine vorhandene Ergebnisdatei wird vollstaendig ersetzt. Unzulaessige Eingaben und fehlende Daten werden mit einer verstaendlichen Meldung und einem Fehler-Ende-Code beantwortet, ohne eine Ergebnisdatei zu erzeugen.
 
 ## Gemessene Kennzahlen
 

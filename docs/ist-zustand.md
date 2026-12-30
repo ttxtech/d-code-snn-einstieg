@@ -7,12 +7,12 @@ Was es heute gibt. Wird am Ende jedes Builds nachgeführt. Die Architektur eines
 | Teil | Ort | Aufgabe |
 | --- | --- | --- |
 | Startbefehl | main.py | optionale Anzahl Trainingsbilder prüfen, beide Netze nacheinander trainieren, Zusammenfassung ausgeben |
-| Daten | daten.py | MNIST mit festem Startwert laden und deterministisch in Trainings- und Testmenge teilen |
+| Daten | daten.py | MNIST-IDX-Rohdaten mit torch parsen, mit festem Startwert laden und deterministisch in Trainings- und Testmenge teilen |
 | Gepulstes Netz | snn.py | snnTorch-LIF-Netz (784 → 128 → 10, 25 Zeitschritte, Rate Coding) auf der CPU trainieren und auswerten |
 | Klassisches Netz | ann.py | ReLU-Netz (784 → 128 → 10) auf der CPU trainieren und auswerten |
 | Auswertung | auswertung.py | Kennzahlen sammeln und ergebnisse.json atomar schreiben |
 | Einstellungen | einstellungen.py | fester Startwert, Bildanzahlen, Epochen und Lernraten |
-| Adapter-Zelle | grenze/ | Interpreterwechsel mit Elternwache (prozess.py) und atomarer Dateizugriff (dateisystem.py); in docs/stack.md als Adapter-Zelle genannt |
+| Adapter-Zelle | grenze/ | Interpreterwechsel mit Elternwache (prozess.py), atomarer Dateizugriff (dateisystem.py) und MNIST-Rohdaten aus dem Cache laden und nachladen (mnist.py); in docs/stack.md als Adapter-Zelle genannt |
 
 ## Datenmodell
 
