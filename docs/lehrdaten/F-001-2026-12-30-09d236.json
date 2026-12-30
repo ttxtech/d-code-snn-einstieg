@@ -1,0 +1,74 @@
+{
+  "format": "d-code-lehrdaten",
+  "version": 2,
+  "id": "F-001-2026-12-30-09d236",
+  "zeit": "2026-12-30T21:51:52.511Z",
+  "feature": "F-001",
+  "aufgabe": {
+    "text": "Baue in diesem Projekt ein kleines, lauffähiges Python-Projekt zum Einstieg in Spiking Neural Networks (SNN) nach dem Muster „Gepulste Ziffernerkennung mit snnTorch“.\n\nZiel:\n- Ein gepulstes neuronales Netz (Spiking Neural Network, SNN) mit Leaky Integrate-and-Fire-Neuronen (snnTorch) auf handschriftlichen Ziffern (MNIST) trainieren.\n- Es mit einem klassischen neuronalen Netz (ANN) vergleichen: Genauigkeit (Test), Anzahl Spikes (SNN) bzw. Rechenoperationen (ANN) und Trainingszeit.\n\nAnforderungen:\n1. Python 3.13 mit virtueller Umgebung; Pakete torch, torchvision, snntorch, matplotlib, pytest.\n2. SNN: 28x28 -> 128 (LIF) -> 10, 25 Zeitschritte, Rate Coding, feste Zufallsseeds.\n3. ANN-Vergleich: gleiche Architektur und gleiche Daten (ReLU).\n4. Kleine MNIST-Teilmenge (z. B. 2.000 Training / 500 Test) oder wenige Epochen; Laufzeit auf CPU wenige Minuten.\n5. Ergebnisse in ergebnisse.json und README.md (Ergebnistabelle + Startanleitung); pytest-Tests für Kernfunktionen.\n6. Am Ende: Git-Repository anlegen und auf GitHub veröffentlichen (Konto ttxtech, Repo-Name d-code-snn-einstieg).\n\nAbnahme: Ein Befehl startet Training und Vergleich und erzeugt die Ergebnisse; Tests grün; README mit Zahlen; ergebnisse.json vorhanden.",
+    "plan": "kein Plan vorhanden"
+  },
+  "plan": "kein Plan vorhanden",
+  "loesung": "diff --git a/docs/berichte/2026-12-30-F-001.md b/docs/berichte/2026-12-30-F-001.md\nnew file mode 100644\nindex 0000000..b2857a4\n--- /dev/null\n+++ b/docs/berichte/2026-12-30-F-001.md\n@@ -0,0 +1,24 @@\n+# Bericht an die Geschäftsleitung\n+\n+Auftrag: F-001 – Baue in diesem Projekt ein kleines, lauffähiges Python-Projekt zum Einstieg in Spiking Neural Networks (SNN) nach dem Muster „Gepulste Ziffernerkennung mit snnTorch“.\n+\n+Ziel:\n+- Ein gepulstes neuronales Netz (Spiking Neural Network, SNN) mit Leaky … (snnTorch) auf handschriftlichen Ziffern (MNIST) tr… · Stand: annahme · Zeitpunkt: 2026-12-30 22:48\n+\n+## Fertig (mit Commit)\n+Nichts fertig.\n+\n+## Offen mit Grund\n+- Offene Schranke Eigener Fehler — Grund: D-Code ist bei Projektannahme auf einen eigenen Fehler gestoßen und hat angehalten. Ihr Projekt ist unverändert bis auf: tests/__init__.py. Technischer Wortlaut: Der Testbefehl ist am Projektgerüst gescheitert: Ran 0 tests in 0.000s / Ende-Code 5 … NO TESTS RAN Testzahl: keine\n+  - Versuch 1: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten.\n+- Letzter Versuch (annahme, Runde 1, Versuch 1): Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten.\n+\n+## Gepusht (ls-remote)\n+Nicht gepusht.\n+\n+## Hinweise\n+- Verbrauch: {\"jeModell\":{\"deepseek-pro\":{\"tokensEin\":180606,\"tokensAus\":75988,\"cache\":5044096,\"aufrufe\":2,\"gemessen\":2}},\"aufrufe\":2,\"nichtGemessen\":0,\"proAufrufe\":2,\"gespart\":0}\n+- Rollen: Bau deepseek-flash · Prüfung deepseek-pro · Diagnose deepseek-pro · Abnahme deepseek-pro · Lernen deepseek-flash\n+\n+## Lehrdaten\n+Lehrdaten: geschrieben – F-001-2026-12-30-1ecabe.json\ndiff --git a/docs/lehrdaten/F-001-2026-12-30-1ecabe.json b/docs/lehrdaten/F-001-2026-12-30-1ecabe.json\nnew file mode 100644\nindex 0000000..529814e\n--- /dev/null\n+++ b/docs/lehrdaten/F-001-2026-12-30-1ecabe.json\n@@ -0,0 +1,68 @@\n+{\n+  \"format\": \"d-code-lehrdaten\",\n+  \"version\": 2,\n+  \"id\": \"F-001-2026-12-30-1ecabe\",\n+  \"zeit\": \"2026-12-30T21:48:08.040Z\",\n+  \"feature\": \"F-001\",\n+  \"aufgabe\": {\n+    \"text\": \"Baue in diesem Projekt ein kleines, lauffähiges Python-Projekt zum Einstieg in Spiking Neural Networks (SNN) nach dem Muster „Gepulste Ziffernerkennung mit snnTorch“.\\n\\nZiel:\\n- Ein gepulstes neuronales Netz (Spiking Neural Network, SNN) mit Leaky Integrate-and-Fire-Neuronen (snnTorch) auf handschriftlichen Ziffern (MNIST) trainieren.\\n- Es mit einem klassischen neuronalen Netz (ANN) vergleichen: Genauigkeit (Test), Anzahl Spikes (SNN) bzw. Rechenoperationen (ANN) und Trainingszeit.\\n\\nAnforderungen:\\n1. Python 3.13 mit virtueller Umgebung; Pakete torch, torchvision, snntorch, matplotlib, pytest.\\n2. SNN: 28x28 -> 128 (LIF) -> 10, 25 Zeitschritte, Rate Coding, feste Zufallsseeds.\\n3. ANN-Vergleich: gleiche Architektur und gleiche Daten (ReLU).\\n4. Kleine MNIST-Teilmenge (z. B. 2.000 Training / 500 Test) oder wenige Epochen; Laufzeit auf CPU wenige Minuten.\\n5. Ergebnisse in ergebnisse.json und README.md (Ergebnistabelle + Startanleitung); pytest-Tests für Kernfunktionen.\\n6. Am Ende: Git-Repository anlegen und auf GitHub veröffentlichen (Konto ttxtech, Repo-Name d-code-snn-einstieg).\\n\\nAbnahme: Ein Befehl startet Training und Vergleich und erzeugt die Ergebnisse; Tests grün; README mit Zahlen; ergebnisse.json vorhanden.\",\n+    \"plan\": \"kein Plan vorhanden\"\n+  },\n+  \"plan\": \"kein Plan vorhanden\",\n+  \"loesung\": \"keine Loesung uebergeben\",\n+  \"schichten\": {\n+    \"kit\": \"nicht gemessen\",\n+    \"regeln\": \"nicht gemessen\",\n+    \"dokument\": \"nicht gemessen\",\n+    \"ki\": \"nicht gemessen\"\n+  },\n+  \"befunde\": [\n+    \"Versuch 1/1 abgelehnt: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten.\"\n+  ],\n+  \"korrekturen\": [\n+    \"Versuch 1/1 abgelehnt: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten.\"\n+  ],\n+  \"modell\": \"deepseek-pro\",\n+  \"verbrauch\": {\n+    \"jeModell\": {\n+      \"deepseek-pro\": {\n+        \"tokensEin\": 180606,\n+        \"tokensAus\": 75988,\n+        \"cache\": 5044096,\n+        \"aufrufe\": 2,\n+        \"gemessen\": 2\n+      }\n+    },\n+    \"aufrufe\": 2,\n+    \"nichtGemessen\": 0,\n+    \"proAufrufe\": 2,\n+    \"gespart\": 0\n+  },\n+  \"lernstandVorher\": {},\n+  \"lernstandNachher\": {},\n+  \"ausgang\": \"angehalten: D-Code ist bei Projektannahme auf einen eigenen Fehler gestoßen und hat angehalten. Ihr Projekt ist unverändert bis auf: tests/__init__.py. Technischer Wortlaut: Der Testbefehl ist am Projektgerüst gescheitert: Ran 0 tests in 0.000s / Ende-Code 5 ---------------------------------------------------------------------- NO TESTS RAN Testzahl: keine\",\n+  \"spezifikation\": \"\",\n+  \"modelle\": [\n+    {\n+      \"schritt\": \"plan\",\n+      \"runde\": 1,\n+      \"versuch\": 1,\n+      \"modell\": \"deepseek-pro\"\n+    }\n+  ],\n+  \"modellsatz\": \"api\",\n+  \"dateien\": [],\n+  \"basis\": \"555dbf1f512baae904986704c32a278fddcbc7d6\",\n+  \"kopf\": \"555dbf1f512baae904986704c32a278fddcbc7d6\",\n+  \"bauModell\": \"\",\n+  \"pruefModell\": \"\",\n+  \"rollen\": {\n+    \"bauen\": \"deepseek-flash\",\n+    \"pruefen\": \"deepseek-pro\",\n+    \"diagnose\": \"deepseek-pro\",\n+    \"abnahme\": \"deepseek-pro\",\n+    \"lernen\": \"deepseek-flash\"\n+  },\n+  \"gleichesModell\": false,\n+  \"denkSchleifen\": []\n+}\ndiff --git a/docs/lernnachweis/F-001-2026-12-30-b3e99d.json b/docs/lernnachweis/F-001-2026-12-30-b3e99d.json\nnew file mode 100644\nindex 0000000..c256c42\n--- /dev/null\n+++ b/docs/lernnachweis/F-001-2026-12-30-b3e99d.json\n@@ -0,0 +1,25 @@\n+{\n+  \"format\": \"d-code-lernnachweis\",\n+  \"version\": 1,\n+  \"id\": \"F-001-2026-12-30-b3e99d\",\n+  \"zeit\": \"2026-12-30T21:48:08.040Z\",\n+  \"feature\": \"F-001\",\n+  \"modell\": \"\",\n+  \"dauerMs\": \"nicht gemessen\",\n+  \"schritte\": \"nicht gemessen\",\n+  \"proAufrufe\": 2,\n+  \"gateRunden\": \"nicht gemessen\",\n+  \"tokens\": {\n+    \"jeModell\": {\n+      \"deepseek-pro\": {\n+        \"ein\": \"nicht gemessen\",\n+        \"aus\": \"nicht gemessen\",\n+        \"cacheTreffer\": \"nicht gemessen\"\n+      }\n+    }\n+  },\n+  \"befunde\": [],\n+  \"rueckfragen\": [],\n+  \"gelerntes\": [],\n+  \"zahl\": \"b3e99d\"\n+}\ndiff --git a/docs/restliste.md b/docs/restliste.md\nnew file mode 100644\nindex 0000000..459be7b\n--- /dev/null\n+++ b/docs/restliste.md\n@@ -0,0 +1,3 @@\n+# Restliste\n+\n+Offene Punkte des Projekts. Abgehakt wird nur mit Beleg (Commit, Befehl, Datei).\ndiff --git a/tests/__init__.py b/tests/__init__.py\nnew file mode 100644\nindex 0000000..e69de29",
+  "schichten": {
+    "kit": "nicht gemessen",
+    "regeln": "gruen",
+    "dokument": "nicht gemessen",
+    "ki": "nicht gemessen"
+  },
+  "befunde": [
+    "Versuch 1/1 abgelehnt: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten."
+  ],
+  "korrekturen": [
+    "Versuch 1/1 abgelehnt: Das Modell hat die Denk-Grenze von 150000 Zeichen überschritten, ohne zu antworten."
+  ],
+  "modell": "deepseek-pro",
+  "verbrauch": {
+    "jeModell": {
+      "deepseek-pro": {
+        "tokensEin": 180606,
+        "tokensAus": 75988,
+        "cache": 5044096,
+        "aufrufe": 2,
+        "gemessen": 2
+      }
+    },
+    "aufrufe": 2,
+    "nichtGemessen": 0,
+    "proAufrufe": 2,
+    "gespart": 0
+  },
+  "lernstandVorher": {},
+  "lernstandNachher": {},
+  "ausgang": "angehalten: D-Code ist bei Projektannahme auf einen eigenen Fehler gestoßen und hat angehalten. Ihr Projekt ist unverändert bis auf: nichts; es steht keine Änderung aus. Technischer Wortlaut: Die Torprobe am Grundgerüst ist rot: gates (Ende-Code 1), werkzeuge (Ende-Code 3), werkzeug-bandit (Ende-Code 1), werkzeug-pip-audit (Ende-Code 1). Erste rote Stelle: Tests – ----------------------------------------------------------------------. Befehl und Ausgabe im Wortlaut:\n--- gates:\nPrüftor-Bericht\nProjekt: C:\\aio-leitung\\d-code\\projekte\\p-snn-einstieg\nRegel: Gates aus docs/stack.md\nErgebnis: nicht bestanden\n\nGate: Linter\nErgebnis: nicht vorhanden (begründet)\nGrund: kein Linter im Projekt eingerichtet\n\nGate: Format\nErgebnis: nicht vorhanden (begründet)\nGrund: kein Formatierer im Projekt eingerichtet\n\nGate: Build\nErgebnis: nicht vorhanden (begründet)\nGrund: Python wird direkt ausgeführt, kein Übersetzungsbefehl\n\nGate: Tests\nBefehl: python -m unittest discover -s tests -v\nErgebnis: nicht bestanden\nEnde-Code: 5\nAusgabe:\n----------------------------------------------------------------------\nRan 0 tests in 0.000s\nNO TESTS RAN\n\n\n--- werkzeuge:\nPrüftor-Bericht\nProjekt: C:\\aio-leitung\\d-code\\projekte\\p-snn-einstieg\nRegel: Prüfwerkzeuge\nErgebnis: nicht prüfbar\n\nWerkzeug: gitleaks\nFassung: nicht ermittelt\nFassung-Ende-Code: 1\nPrüfbefehl: gitleaks detect --source . --no-banner --redact --exit-code 1\nErgebnis: nicht prüfbar\nGrund: Der Fassungsbefehl endet mit 1.\nRoh-Ausgabe (letzte 40 Zeilen):\n(keine Ausgabe)\n\nWerkzeug: Semgrep\nFassung: nicht ermittelt\nFassung-Ende-Code: 1\nPrüfbefehl: semgrep scan --quiet --error --config auto .\nErgebnis: nicht prüfbar\nGrund: Der Fassungsbefehl endet mit 1.\nRoh-Ausgabe (letzte 40 Zeilen):\n(keine Ausgabe)\n\nWerkzeug: Trivy\nFassung: nicht ermittelt\nFassung-Ende-Code: 1\nPrüfbefehl: trivy fs --quiet --scanners vuln --exit-code 1 .\nErgebnis: nicht prüfbar\nGrund: Der Fassungsbefehl endet mit 1.\nRoh-Ausgabe (letzte 40 Zeilen):\n(keine Ausgabe)\n\nWerkzeug: OSV-Scanner\nFassung: nicht ermittelt\nFassung-Ende-Code: 1\nPrüfbefehl: osv-scanner scan source -r .\nErgebnis: nicht prüfbar\nGrund: Der Fassungsbefehl endet mit 1.\nRoh-Ausgabe (letzte 40 Zeilen):\n(keine Ausgabe)\n\nWerkzeug: Syft\nFassung: nicht ermittelt\nFassung-Ende-Code: 1\nPrüfbefehl: syft dir:. --quiet\nErgebnis: nicht prüfbar\nGrund: Der Fassungsbefehl endet mit 1.\nRoh-Ausgabe (letzte 40 Zeilen):\n(keine Ausgabe)\n\nWerkzeug: Grype\nFassung: nicht ermittelt\nFassung-Ende-Code: 1\nPrüfbefehl: grype dir:. --fail-on high\nErgebnis: nicht prüfbar\nGrund: Der Fassungsbefehl endet mit 1.\nRoh-Ausgabe (letzte 40 Zeilen):\n(keine Ausgabe)\n\nWerkzeug: cargo-deny\nErgeb … (161 Zeichen mehr)\n--- werkzeug-bandit:\nPruefwerkzeug fehlt: bandit (nicht am Rechner). Naechster Schritt: bandit installieren (die Installation macht die Betreuung). Runde rot.\n--- werkzeug-pip-audit:\nPruefwerkzeug fehlt: pip-audit (nicht am Rechner). Naechster Schritt: pip-audit installieren (die Installation macht die Betreuung). Runde rot.",
+  "spezifikation": "",
+  "modelle": [
+    {
+      "schritt": "plan",
+      "runde": 1,
+      "versuch": 1,
+      "modell": "deepseek-pro"
+    }
+  ],
+  "modellsatz": "api",
+  "dateien": [
+    "docs/berichte/2026-12-30-F-001.md",
+    "docs/lehrdaten/F-001-2026-12-30-1ecabe.json",
+    "docs/lernnachweis/F-001-2026-12-30-b3e99d.json",
+    "docs/restliste.md",
+    "tests/__init__.py"
+  ],
+  "basis": "555dbf1f512baae904986704c32a278fddcbc7d6",
+  "kopf": "6af50ee73ece971a95820f82ca6c07ebc1836bd9",
+  "bauModell": "",
+  "pruefModell": "",
+  "rollen": {
+    "bauen": "deepseek-flash",
+    "pruefen": "deepseek-pro",
+    "diagnose": "deepseek-pro",
+    "abnahme": "deepseek-pro",
+    "lernen": "deepseek-flash"
+  },
+  "gleichesModell": false,
+  "denkSchleifen": []
+}
