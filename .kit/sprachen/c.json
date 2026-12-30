@@ -1,0 +1,10 @@
+{
+  "sprache": "c",
+  "testen": "ctest --test-dir build --output-on-failure",
+  "tests_auflisten": "ctest --test-dir build -N",
+  "linter": "cmake --build build --target lint",
+  "format": "cmake --build build --target format-check",
+  "bauen": "cmake --build build",
+  "erfolgsmarker": "tests passed",
+  "bauen_vor_testen": true
+}

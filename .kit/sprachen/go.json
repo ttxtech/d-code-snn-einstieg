@@ -1,0 +1,10 @@
+{
+  "sprache": "go",
+  "testen": "go test ./...",
+  "tests_auflisten": "go test -list . ./...",
+  "linter": "go vet ./...",
+  "format": "gofmt -l cmd",
+  "bauen": "go build -trimpath -o wz.exe ./cmd/wz",
+  "erfolgsmarker": "ok",
+  "bauen_vor_testen": true
+}

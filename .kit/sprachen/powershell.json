@@ -1,0 +1,10 @@
+{
+  "sprache": "powershell",
+  "testen": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/Testen.ps1",
+  "tests_auflisten": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/TestsAuflisten.ps1",
+  "linter": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/Lint.ps1",
+  "format": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/FormatPruefen.ps1",
+  "bauen": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/Bauen.ps1",
+  "erfolgsmarker": "fehlgeschlagen: 0",
+  "bauen_vor_testen": false
+}

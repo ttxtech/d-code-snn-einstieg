@@ -1,0 +1,10 @@
+{
+  "sprache": "shell",
+  "testen": "bats --formatter pretty tests/",
+  "tests_auflisten": "bats --formatter pretty tests/ --filter platzhalter",
+  "linter": "shellcheck src/probe.sh",
+  "format": "shfmt -d src/probe.sh",
+  "bauen": "shellcheck src/probe.sh",
+  "erfolgsmarker": "fehler: 0",
+  "bauen_vor_testen": false
+}

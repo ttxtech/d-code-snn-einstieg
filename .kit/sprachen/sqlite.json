@@ -1,0 +1,10 @@
+{
+  "sprache": "sqlite",
+  "testen": "node --test \"tests/**/*.test.mjs\"",
+  "tests_auflisten": "node --test --test-reporter=tap \"tests/**/*.test.mjs\"",
+  "linter": ".venv\\Scripts\\sqlfluff.exe lint src",
+  "format": ".venv\\Scripts\\sqlfluff.exe format src && git diff --exit-code -- src",
+  "bauen": "sqlite3 ':memory:' \".read src/schema.sql\" \"PRAGMA integrity_check;\"",
+  "erfolgsmarker": "fail 0",
+  "bauen_vor_testen": false
+}

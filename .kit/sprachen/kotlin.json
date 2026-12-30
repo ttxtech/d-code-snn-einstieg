@@ -1,0 +1,10 @@
+{
+  "sprache": "kotlin",
+  "testen": "kotlinc -script tests/pruefung.main.kts",
+  "tests_auflisten": "kotlinc -script tests/pruefung.main.kts -- --liste",
+  "linter": "kotlinc -version",
+  "format": "kotlinc -version",
+  "bauen": "kotlinc src/Main.kt -include-runtime -d build/main.jar",
+  "erfolgsmarker": "# fail 0",
+  "bauen_vor_testen": false
+}

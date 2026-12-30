@@ -1,0 +1,10 @@
+{
+  "sprache": "csharp",
+  "testen": "dotnet test Wz.sln",
+  "tests_auflisten": "dotnet test Wz.sln --list-tests",
+  "linter": "dotnet format analyzers Wz.sln --verify-no-changes --severity warn --no-restore",
+  "format": "dotnet format whitespace Wz.sln --verify-no-changes --no-restore",
+  "bauen": "dotnet build Wz.sln -warnaserror --no-restore",
+  "erfolgsmarker": "Passed!",
+  "bauen_vor_testen": true
+}

@@ -1,0 +1,10 @@
+{
+  "sprache": "wasm",
+  "testen": "cargo test && node --test test/wasm.test.mjs",
+  "tests_auflisten": "cargo test -- --list && node --test --test-reporter=spec test/wasm.test.mjs",
+  "linter": "cargo clippy --all-targets -- -D warnings",
+  "format": "cargo fmt --check",
+  "bauen": "wasm-pack build --target nodejs --release",
+  "erfolgsmarker": "fail 0",
+  "bauen_vor_testen": true
+}

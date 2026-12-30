@@ -1,0 +1,10 @@
+{
+  "sprache": "lean",
+  "testen": "lake test",
+  "tests_auflisten": "lake exe test --liste",
+  "linter": "lake lint --builtin-only --lint-only .all",
+  "format": "lake exe format_pruefen",
+  "bauen": "lake build",
+  "erfolgsmarker": "0 fehlgeschlagen",
+  "bauen_vor_testen": true
+}

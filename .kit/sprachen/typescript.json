@@ -1,0 +1,10 @@
+{
+  "sprache": "typescript",
+  "testen": "npm test",
+  "tests_auflisten": "npm run test:list",
+  "linter": "npm run lint",
+  "format": "npm run format:check",
+  "bauen": "npm run build",
+  "erfolgsmarker": "fail 0",
+  "bauen_vor_testen": true
+}

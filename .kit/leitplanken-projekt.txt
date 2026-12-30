@@ -1,0 +1,2 @@
+# Zusätzliche gesperrte Befehle dieses Projekts: ein Textstück je Zeile (Groß/Klein egal).
+# Kommt das Textstück in einem Befehl vor, wird der Befehl gesperrt.

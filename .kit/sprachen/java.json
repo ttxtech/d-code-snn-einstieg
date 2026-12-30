@@ -1,0 +1,10 @@
+{
+  "sprache": "java",
+  "testen": "powershell -NoProfile -ExecutionPolicy Bypass -File werkzeuge\\Testen.ps1",
+  "tests_auflisten": "powershell -NoProfile -ExecutionPolicy Bypass -File werkzeuge\\TestsAuflisten.ps1",
+  "linter": "powershell -NoProfile -ExecutionPolicy Bypass -File werkzeuge\\Lint.ps1",
+  "format": "powershell -NoProfile -ExecutionPolicy Bypass -File werkzeuge\\FormatPruefen.ps1",
+  "bauen": "powershell -NoProfile -ExecutionPolicy Bypass -File werkzeuge\\Bauen.ps1",
+  "erfolgsmarker": "ERGEBNIS: GRUEN",
+  "bauen_vor_testen": true
+}

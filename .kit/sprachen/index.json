@@ -1,0 +1,21 @@
+{
+  "sprachen": [
+    "rust",
+    "go",
+    "python",
+    "typescript",
+    "java",
+    "csharp",
+    "php",
+    "c",
+    "sqlite",
+    "postgresql",
+    "wasm",
+    "lean",
+    "kotlin",
+    "swift",
+    "ruby",
+    "shell",
+    "powershell"
+  ]
+}

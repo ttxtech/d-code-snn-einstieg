@@ -1,0 +1,10 @@
+{
+  "sprache": "postgresql",
+  "testen": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test.ps1",
+  "tests_auflisten": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/tests-list.ps1",
+  "linter": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/lint.ps1",
+  "format": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/format.ps1",
+  "bauen": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/build.ps1",
+  "erfolgsmarker": "tests passed",
+  "bauen_vor_testen": false
+}

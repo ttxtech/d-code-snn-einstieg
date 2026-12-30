@@ -1,0 +1,10 @@
+{
+  "sprache": "swift",
+  "testen": "swift test",
+  "tests_auflisten": "swift test list",
+  "linter": "swift build",
+  "format": "swift build",
+  "bauen": "swift build",
+  "erfolgsmarker": "Executed 0 tests",
+  "bauen_vor_testen": true
+}

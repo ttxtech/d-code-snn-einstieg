@@ -1,0 +1,10 @@
+{
+  "sprache": "php",
+  "testen": "php tests/run.php",
+  "tests_auflisten": "php tests/run.php --list",
+  "linter": "php tools/lint.php",
+  "format": "php tools/format.php --check",
+  "bauen": "php -d phar.readonly=0 tools/build.php",
+  "erfolgsmarker": "fehlgeschlagen: 0",
+  "bauen_vor_testen": false
+}

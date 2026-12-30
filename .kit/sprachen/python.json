@@ -1,0 +1,10 @@
+{
+  "sprache": "python",
+  "testen": ".venv\\Scripts\\python.exe -m unittest discover -s tests -v",
+  "tests_auflisten": ".venv\\Scripts\\python.exe werkzeuge\\tests_auflisten.py",
+  "linter": ".venv\\Scripts\\ruff.exe check .",
+  "format": ".venv\\Scripts\\ruff.exe format --check .",
+  "bauen": ".venv\\Scripts\\python.exe -m py_compile wz.py",
+  "erfolgsmarker": "OK",
+  "bauen_vor_testen": false
+}

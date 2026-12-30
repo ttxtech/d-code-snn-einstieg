@@ -1,0 +1,10 @@
+{
+  "sprache": "rust",
+  "testen": "cargo test",
+  "tests_auflisten": "cargo test -- --list",
+  "linter": "cargo clippy --all-targets -- -D warnings",
+  "format": "cargo fmt --check",
+  "bauen": "cargo build --release",
+  "erfolgsmarker": "test result: ok",
+  "bauen_vor_testen": true
+}

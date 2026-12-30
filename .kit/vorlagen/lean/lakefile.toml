@@ -1,0 +1,23 @@
+name = "sprachtest"
+version = "0.1.0"
+defaultTargets = ["Sprachtest", "format_pruefen", "pruefe_verbote", "test"]
+testDriver = "test"
+
+[leanOptions]
+warningAsError = true
+autoImplicit = false
+
+[[lean_lib]]
+name = "Sprachtest"
+
+[[lean_exe]]
+name = "format_pruefen"
+root = "Scripts.FormatPruefen"
+
+[[lean_exe]]
+name = "pruefe_verbote"
+root = "Scripts.PruefeVerbot"
+
+[[lean_exe]]
+name = "test"
+root = "Test"
