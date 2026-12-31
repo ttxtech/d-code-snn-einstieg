@@ -1,0 +1,33 @@
+{
+  "format": "d-code-lernnachweis",
+  "version": 1,
+  "id": "F-001-2026-12-31-4f54d3",
+  "zeit": "2026-12-31T00:25:37.255Z",
+  "feature": "F-001",
+  "modell": "",
+  "dauerMs": "nicht gemessen",
+  "schritte": "nicht gemessen",
+  "proAufrufe": 12,
+  "gateRunden": 2,
+  "tokens": {
+    "jeModell": {
+      "deepseek-pro": {
+        "ein": "nicht gemessen",
+        "aus": "nicht gemessen",
+        "cacheTreffer": "nicht gemessen"
+      },
+      "deepseek-flash": {
+        "ein": "nicht gemessen",
+        "aus": "nicht gemessen",
+        "cacheTreffer": "nicht gemessen"
+      }
+    }
+  },
+  "befunde": [
+    "Runde 1: Regeln: Runde 1, grün regeln (Ende-Code 0), grün gates (Ende-Code 0), grün rotgruen (Ende-Code 0), grün tests (Ende-Code 0), rot werkzeuge (Ende-Code 1), rot mutanten (Ende-Code 1), grün werkzeug-bandit (Ende-Code 0), rot werkzeug-pip-audit (Ende-Code 1), grün Kern ohne Ein-/Ausgabe-Pakete (Ende-Code 0), rot Typregeln (Ende-Code 1), grün Eigenschafts-Tests (Ende-Code 0), gilt nicht Beweis-Prüfung: keine kritischen Zellen in der Projektarchitektur markiert, gilt nicht WebAssembly als Komponente: kein WebAssembly-Projekt erkannt, gilt nicht Weitere Sprachen: keine weitere Sprache erkannt (erlaubt: kotlin, swift, ruby, shell, powershell)\nwerkzeuge (Ende-Code 1):\nPrüftor-Bericht\nProjekt: C:\\aio-leitung\\d-code\\projekte\\p-snn-einstieg\nRegel: Prüfwerkzeuge\nErgebnis: nicht bestanden\n\nWerkzeug: gitleaks\nFassung: 8.30.1\nFassung-Ende-Code: 0\nPrüfbefehl: gitleaks detect --source . --no-banner --redact --exit-code 1\nErgebnis: bestanden\nEnde-Code: 0\nRoh-Ausgabe (letzte 40 Zeilen):\n12:39AM INF 19 com …",
+    "Runde 2: Regeln: Runde 2, grün regeln (Ende-Code 0), grün gates (Ende-Code 0), grün rotgruen (Ende-Code 0), grün tests (Ende-Code 0), rot werkzeuge (Ende-Code 1), rot mutanten (Ende-Code 0), grün werkzeug-bandit (Ende-Code 0), grün werkzeug-pip-audit (Ende-Code 0), grün Kern ohne Ein-/Ausgabe-Pakete (Ende-Code 0), grün Typregeln (Ende-Code 0), grün Eigenschafts-Tests (Ende-Code 0), gilt nicht Beweis-Prüfung: keine kritischen Zellen in der Projektarchitektur markiert, gilt nicht WebAssembly als Komponente: kein WebAssembly-Projekt erkannt, gilt nicht Weitere Sprachen: keine weitere Sprache erkannt (erlaubt: kotlin, swift, ruby, shell, powershell)\nwerkzeuge (Ende-Code 1):\nPrüftor-Bericht\nProjekt: C:\\aio-leitung\\d-code\\projekte\\p-snn-einstieg\nRegel: Prüfwerkzeuge\nErgebnis: nicht bestanden\n\nWerkzeug: gitleaks\nFassung: 8.30.1\nFassung-Ende-Code: 0\nPrüfbefehl: gitleaks detect --source . --no-banner --redact --exit-code 1\nErgebnis: bestanden\nEnde-Code: 0\nRoh-Ausgabe (letzte 40 Zeilen):\n12:59AM INF 20 c …"
+  ],
+  "rueckfragen": [],
+  "gelerntes": [],
+  "zahl": "4f54d3"
+}
